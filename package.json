@@ -1,3 +1,4 @@
+
 {
   "name": "skylauncher",
   "version": "0.1.0",
@@ -21,7 +22,6 @@
   "devDependencies": {
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
-    "@vitejs/tsconfig": "latest",
     "electron": "^33.2.1",
     "electron-builder": "^25.1.8",
     "typescript": "~5.7.2",
@@ -44,9 +44,7 @@
       "target": [
         {
           "target": "nsis",
-          "arch": [
-            "x64"
-          ]
+          "arch": ["x64"]
         }
       ],
       "artifactName": "SkyLauncher-Setup-${version}.${ext}"
