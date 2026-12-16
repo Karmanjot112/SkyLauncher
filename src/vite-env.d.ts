@@ -1,0 +1,2 @@
+/// <reference types="vite/client" />
+declare global { interface Window { sky?: {listProfiles:()=>Promise<any[]>;saveProfiles:(p:any[])=>Promise<boolean>;chooseSkin:()=>Promise<string|null>;dataDir:()=>Promise<string>;openPath:(p:string)=>Promise<void>} } } export {};

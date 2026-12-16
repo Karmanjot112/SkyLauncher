@@ -1,0 +1,1 @@
+const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('sky',{listProfiles:()=>ipcRenderer.invoke('profiles:list'),saveProfiles:p=>ipcRenderer.invoke('profiles:save',p),chooseSkin:()=>ipcRenderer.invoke('files:skin'),dataDir:()=>ipcRenderer.invoke('app:dataDir'),openPath:p=>ipcRenderer.invoke('app:openPath',p)});
