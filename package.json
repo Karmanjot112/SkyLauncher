@@ -7,7 +7,7 @@
   "main": "electron/main.cjs",
   "scripts": {
     "dev": "vite",
-    "build": "npm run build:web && electron-builder --win nsis --x64",
+    "build": "npm run build:web && electron-builder --win nsis --x64 --publish never",
     "build:web": "tsc -b && vite build",
     "electron": "electron ."
   },
